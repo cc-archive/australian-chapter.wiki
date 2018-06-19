@@ -5,22 +5,22 @@ Tuesday 29 May 2019 11:00 - 12:00
 In person at QUT Gardens Point Campus and online via Zoom.  
 
 ## Present:
-Baden Appleyard 
-Cat Wattiaux 
-Delia Browne 
-Elliott Bledisloe
-Jessica Coates
-Jessica Stevens
-Margaret Warren
-Nerida Quatermass;
-Nic Suzor;
-Paula Callan;
-Tom Cochrane;
-Ginny Barbour;
-Adrian Stagg;
-Prodip Roy;
-Rocco Rinaldo; and
-Lisa Swilita.
+* Baden Appleyard 
+* Cat Wattiaux 
+* Delia Browne 
+* Elliott Bledisloe
+* Jessica Coates
+* Jessica Stevens
+* Margaret Warren
+* Nerida Quatermass;
+* Nic Suzor;
+* Paula Callan;
+* Tom Cochrane;
+* Ginny Barbour;
+* Adrian Stagg;
+* Prodip Roy;
+* Rocco Rinaldo; and
+* Lisa Swilita.
 
 ## Apologies:
 Kylie Pappalardo
@@ -151,24 +151,23 @@ Some suggestions in comments section:
 
 ### 7.     Chapter processes and coordination
 ### 8.     Communication and coordination
-•	Proposal: all documentation on CC GitHub repository
-•	Comms: Mailing list? Slack Channel
-•	External: Mailing list?
-•	Logo - follow up item to submit to CC GNC. 
-•	We need to find a way for all of us to communicate but we need to progress our discussions as openly as possible. 
+* Proposal: all documentation on CC GitHub repository
+* Comms: Mailing list? Slack Channel
+* External: Mailing list?
+* Logo - follow up item to submit to CC GNC. 
+* We need to find a way for all of us to communicate but we need to progress our discussions as openly as possible. 
 
 Nic’s suggestion is the CC Slack channel - create an Australian sub channel: 
-•	Reasoning - primary way for people to communicate with the platforms and other ppl in the GN.
-        - Interpersonal communications (outside of meetings). 
-•	Github as a place to put our work and documentation - we will send these links out to all country participants. 
-•	Ginny- how do we authenticate people? 
-•	Nic- this is an issue with making things as open as possible - we risk spammers etc. 
-•	Ginny- perhaps some level of authentication?
-•	Delia- the point of the new network “you need to have some skin in the game”. Not all people will be members straight away but will progress to this once people know who you are. We have people who aren’t our friends (anti copyright reform and activists). We need to be a little careful. Even though you might not be a member yet, once you get established people can vouch for you in the community. Is encouraging people to get to know people in the network and community so that people know your work enough to vouch for you. 
-•	Ginny - public repository - will everything be there. 
-•	Nic- we have committed to making our content open but there may be instances of sensitivity where this may not 
-        already happen.
-•	Jess C- orientation meeting for slack and github - someone who knows what they are doing to spend 30 mins with people to discuss. - Nerida has volunteered to assist with this.  
+* Reasoning - primary way for people to communicate with the platforms and other ppl in the GN - Interpersonal communications (outside of meetings). 
+* Github as a place to put our work and documentation - we will send these links out to all country participants. 
+* Ginny- how do we authenticate people? 
+* Nic- this is an issue with making things as open as possible - we risk spammers etc. 
+* Ginny- perhaps some level of authentication?
+* Delia- the point of the new network “you need to have some skin in the game”. Not all people will be members straight away but will progress to this once people know who you are. We have people who aren’t our friends (anti copyright reform and activists). We need to be a little careful. Even though you might not be a member yet, once you get established people can vouch for you in the community. Is encouraging people to get to know people in the network and community so that people know your work enough to vouch for you. 
+* Ginny - public repository - will everything be there. 
+* Nic- we have committed to making our content open but there may be instances of sensitivity where this may not 
+* already happen.
+* Jess C- orientation meeting for slack and GitHub - someone who knows what they are doing to spend 30 mins with people to discuss. - Nerida has volunteered to assist with this.  
 
 ### 9.  Current and proposed projects 
 
@@ -176,10 +175,10 @@ List of current and proposed projects:
 Ask people on Slack what they are working on and what they might be interested in. 
 
 Project	Person
-Rights reversion 	[ unallocated ]         Elliot interested (?)
-Research: open textbook publishing models	Jessica Stevens
-Research: measuring impact of open publishing	Nicolas Suzor 
-GDPR compliance	
+* Rights reversion 	[ unallocated ]         Elliot interested (?)
+* Research: open textbook publishing models	Jessica Stevens
+* Research: measuring impact of open publishing	Nicolas Suzor 
+* GDPR compliance	
 		
 ### 10. Future meetings
 
