@@ -11,10 +11,10 @@ Agenda:
 * Reversionary Rights Project – Delia and Rocco (https://labs.creativecommons.org/reversionary-rights/)
 * Other projects … 
 4.	Follow ups from last meeting:
-a.	Slack and GitHub Chapter accounts are active; 
-b.	Country Participants to send bio’s via Slack;
-c.	Communications planning for Chapter; and
-d.	Future Projects for Chapter
+* Slack and GitHub Chapter accounts are active; 
+* Country Participants to send bio’s via Slack;
+* Communications planning for Chapter; and
+* Future Projects for Chapter.
 5.	Discuss next Chapter Meeting. 
 
 # Agenda for the Third Creative Commons Australian Chapter Meeting
